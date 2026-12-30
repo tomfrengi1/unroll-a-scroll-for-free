@@ -29,6 +29,8 @@ Checked against sheets that the Vesuvius Challenge or others published for the s
 | Of that, covered by the unwrap | 69% | 69% | 57.7% (429 cm²) | 57.7% (429 cm²) |
 | Ink against published labels (AUC), w058 and w060 | 0.798 and 0.720 | 0.777 and 0.723 | not listed | not listed |
 
+**PHerc1447, correction of 30 December 2026:** both runs used clockwise as the rolling direction. The sheet probably runs counter-clockwise ([TurnLinks](https://github.com/marttibot/turnlinks/blob/main/docs/DIRECTIONS.md)), and the three pages of the key run clockwise as well. So 48.3% and 43.3% say how often HerculeX agrees with those pages, not how often it is right.
+
 The two shares count only the covered papyrus. A shift is needed because the program counts laps from its own start.
 
 **PHerc0139.** On PHerc0139, heights 4032 to 6528, the unwraps cover 57.7% of the checked papyrus (429 of 743 cm2 per scan). Of that, 85.9% (old scan, the start setting here) and 88.9% (rebuilt scan) sit on the right lap. The key is the 37 published laps, with w040 to w049 as corrected by layerslip and reported faults removed; on the laps as published it is 75.6% and 80.9%. Right allows one shift per lap, because the published lap numbers are known to skip; with one shift for everything it is 58.2% and 60.7%. That gap comes from one single step: in both scans, all laps from w023 to w050 need one shift and all laps from w051 to w059 another, exactly one lap apart. The table `published_wraps.csv` of [pherc139-unrolled](https://github.com/AndreasHad04/pherc139-unrolled) 1.1 by Andreas Hadjinicolaou shows the same step at w050, so it most likely sits in the numbers of the published laps and not in HerculeX, and once it is taken into account, one shift for everything gives 85.9% and 88.9% as well. (We looked at this after the planned test, so it is a description and not a test. His count uses a related winding model, so it is not fully independent.) The training data of the winding model is not documented, so it may have seen this scroll.
@@ -119,7 +121,7 @@ On 22 and 23 December 2026 the Vesuvius Challenge published rebuilt versions of 
 | Time to read the ink of PHerc0211 | 34 minutes | 70 minutes | old, twice as fast |
 
 - **PHerc0139:** counted lap by lap, the rebuilt scan is 3.1 points better (95% range 1.3 to 5.4 over 20 blocks, better in 14 of 20). Counted only where both unwraps have papyrus it is 2.9 points (1.2 to 5.2), and on the laps as published 5.3 (1.5 to 9.9).
-- **PHerc1447:** 5.0 points worse. We have no range for that, and only three pages were checked.
+- **PHerc1447:** 5.0 points worse. We have no range for that, only three pages were checked, and runs and pages probably have the wrong rolling direction (see the correction above). So don't count this scroll as evidence for the old scan.
 - Two scrolls can't tell you about a third. We also don't know why they differ.
 
 **What we would do:** unwrap 3 mm of your scroll on both scans (`SCAN = "both"`, about 3 and a half hours for PHerc0211), look at the close-ups side by side, and only then spend the hours on the rest.

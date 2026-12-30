@@ -30,7 +30,7 @@ Come back after about 2 and a half hours. That is what it took with the start se
 
 The papyrus in the pictures is real, but a piece can sit on the wrong lap of the scroll.
 
-- On PHerc1447 only **43 to 48% of the checked papyrus sat on the right lap**.
+- On PHerc1447 only **43 to 48% of the checked papyrus sat on the right lap**, and those runs probably had the wrong rolling direction (see the correction below).
 - On PHerc0139 it was 86% (old scan) and 89% (rebuilt scan) of the papyrus that could be checked, counted lap by lap; see [RESULTS.md](RESULTS.md) for the limits. Counted like PHerc1447, with one shift for everything, it is 58% and 61%.
 - Don't read a word across two pieces without checking.
 - Ink is a guess by a program. It can mark fibres and cracks.
@@ -44,11 +44,13 @@ Three settings at the top of the notebook:
 
 | | |
 |---|---|
-| `SCROLL` | PHerc0139, PHerc0211, PHerc0358, PHerc0813 or PHerc1447 |
+| `SCROLL` | PHerc0139, PHerc0211, PHerc0358 or PHerc0813 |
 | `SCAN` | `"old"`, `"rebuilt"` (the scans of 23 December 2026) or `"both"` |
 | `HEIGHT` | from and to, in slices. 336 slices (3 mm) is the least, 768 (7 mm) is one full slab |
 
-HerculeX has to be told which way a scroll is rolled, and a wrong answer ruins the result without a warning. Only for these five is it confirmed.
+HerculeX has to be told which way a scroll is rolled, and a wrong answer ruins the result without a warning. For these four, independent sources agree.
+
+**Correction, 30 December 2026:** until today PHerc1447 was on this list as clockwise, and I called that confirmed. It is probably wrong. [TurnLinks](https://github.com/marttibot/turnlinks/blob/main/docs/DIRECTIONS.md) followed the innermost sheet of that scroll in the scan and found counter-clockwise, and they report that the scan catalogue says the same. The pages I had checked against (w058, w060 and w062) run clockwise too, so the check could not show the mistake. I have taken the scroll off the list. The directions of the other four match their page.
 
 **Hours for the whole run with the old scan**, calculated from the measured run (PHerc0139, 336 slices, 2.5 hours):
 
@@ -58,7 +60,6 @@ HerculeX has to be told which way a scroll is rolled, and a wrong answer ruins t
 | PHerc0211 | 2.3 to 4.4 | 5.5 to 10.9 |
 | PHerc0358 | 3.6 to 4.4 | 9.1 to 10.8 |
 | PHerc0813 | 3.5 to 4.8 | 8.7 to 11.6 |
-| PHerc1447 | 2.7 to 4.5 | 6.6 to 11.6 |
 
 A rebuilt scan takes longer, because reading its ink takes twice as long. Both scans of PHerc0211 together took 3.4 hours. The notebook prints the hours for your choice before it starts. It refuses what may not fit into one session, and it reckons carefully there, so it can refuse something from the end of this table. To go on after a session, attach the notebook's own output with *Add Input* and run it again.
 
